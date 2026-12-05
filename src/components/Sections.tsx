@@ -141,7 +141,7 @@ export const Education = () => {
           <h2 className="h2">{e.title}</h2>
           <div className="card degrees" style={{ marginTop: 28 }}>
             {e.degrees.map((d) => (
-              <div key={d.course} className="degree">
+              <div key={d.course} className={`degree${done(d.status) ? ' done' : ''}`}>
                 <b>{d.course}</b>
                 <span>{d.school}</span>
                 <small>{d.period}</small>

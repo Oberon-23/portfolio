@@ -91,3 +91,9 @@ p { text-wrap: pretty; }
   .case-num b { font-size: 38px; }
   .pdca { grid-template-columns: 1fr; }
 }
+
+/* Formação: linha do tempo com marcador ao lado de cada graduação */
+.degree { position: relative; padding-left: 46px; }
+.degree::before { content: ""; position: absolute; left: 0; top: calc(50% - 14px); box-sizing: border-box; width: 28px; height: 28px; border-radius: 50%; border: 2px dashed var(--accent); display: grid; place-items: center; font: 700 14px/1 system-ui, sans-serif; }
+.degree.done::before { content: "\2713"; border-style: solid; background: var(--accent); color: var(--accent-ink); }
+.degree:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: calc(50% + 14px); width: 2px; height: calc(100% - 28px); background: var(--accent); }
