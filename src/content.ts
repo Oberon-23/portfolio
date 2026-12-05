@@ -288,7 +288,7 @@ export const CONTENT: Record<Language, Content> = {
         {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
           company: 'Minsait (Indra Group), projeto Petrobras',
-          period: 'mar. 2026 – atual',
+          period: 'mar. 2026 – dez. 2026',
           place: 'Campos dos Goytacazes, RJ',
           bullets: [
             'Ponto focal de qualidade de uma equipe de 18 pessoas, apoiando a supervisão no acompanhamento de CSAT, TMI e backlog.',
@@ -593,7 +593,7 @@ export const CONTENT: Record<Language, Content> = {
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
           company: 'Minsait (Indra Group), Petrobras project',
-          period: 'Mar 2026 – present',
+          period: 'Mar 2026 – Dec 2026',
           place: 'Campos dos Goytacazes, Brazil',
           bullets: [
             'Quality focal point of an 18-person team, supporting supervisors in tracking CSAT, backlog and TMI.',
