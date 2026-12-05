@@ -97,3 +97,11 @@ p { text-wrap: pretty; }
 .degree::before { content: ""; position: absolute; left: 0; top: calc(50% - 14px); box-sizing: border-box; width: 28px; height: 28px; border-radius: 50%; border: 2px dashed var(--accent); display: grid; place-items: center; font: 700 14px/1 system-ui, sans-serif; }
 .degree.done::before { content: "\2713"; border-style: solid; background: var(--accent); color: var(--accent-ink); }
 .degree:not(:last-child)::after { content: ""; position: absolute; left: 13px; top: calc(50% + 14px); width: 2px; height: calc(100% - 28px); background: var(--accent); }
+
+/* Em andamento em amarelo (marcador e selo), nos dois temas */
+.degree:not(.done)::before { border-color: #d4a017; }
+.degree .status:not(.done) { background: rgba(234, 179, 8, .16); border-color: transparent; color: #7a5600; }
+:root[data-theme="dark"] .degree .status:not(.done) { color: #facc15; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .degree .status:not(.done) { color: #facc15; } }
+:root[data-theme="dark"] .degree:not(.done)::before { border-color: #facc15; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .degree:not(.done)::before { border-color: #facc15; } }
