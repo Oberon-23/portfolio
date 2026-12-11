@@ -105,3 +105,12 @@ p { text-wrap: pretty; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .degree .status:not(.done) { color: #facc15; } }
 :root[data-theme="dark"] .degree:not(.done)::before { border-color: #facc15; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .degree:not(.done)::before { border-color: #facc15; } }
+
+/* ---------- rótulos em minúsculas normais (sem caixa alta espaçada) ---------- */
+.eyebrow, .project-cat, .question small, .cert-group h3, .case-cat, .case-num small {
+  text-transform: none; letter-spacing: 0;
+}
+.eyebrow { font-size: 13.5px; }
+.project-cat, .case-cat { font-size: 13px; }
+.question small, .case-num small { font-size: 12.5px; }
+.cert-group h3 { font-size: 13.5px; }
