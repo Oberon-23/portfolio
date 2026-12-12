@@ -135,7 +135,7 @@ export const CONTENT: Record<Language, Content> = {
       groups: [
         { title: 'Processos', items: ['Mapeamento de processos', 'BPMN', 'SIPOC', 'Fluxograma', 'Análise de gargalos', 'Redesenho de processos', 'Padronização', 'Indicadores de processo', 'Automação de processos', 'Kanban', 'Scrum', 'Lean'] },
         { title: 'Melhoria contínua', items: ['Lean Six Sigma', 'PDCA', 'Pareto e Ishikawa', '5 Porquês e 5W2H', 'ISO 9001'] },
-        { title: 'BI e planilhas', items: ['Power BI', 'DAX', 'Excel avançado', 'Macros (VBA)', 'Power Automate'] },
+        { title: 'BI e planilhas', items: ['Power BI', 'DAX', 'Excel avançado', 'Automação de planilhas', 'Macros (VBA)', 'Power Automate', 'Power Apps'] },
         { title: 'Dados', items: ['SQL', 'Python', 'pandas', 'DuckDB', 'Modelagem dimensional'] },
         { title: 'Desenvolvimento', items: ['React', 'TypeScript', 'JavaScript', 'Git'] },
       ],
@@ -293,6 +293,19 @@ export const CONTENT: Record<Language, Content> = {
           bullets: [],
         },
         {
+          role: 'Estagiário de RH (People Analytics)',
+          company: 'Porto do Açu (estágio)',
+          period: 'jun. 2026 – dez. 2026',
+          place: 'São João da Barra, RJ',
+          bullets: [
+            'Automação de processos com Power Automate.',
+            'Criação de aplicativo com Power Apps.',
+            'Criação e atualização de dashboards em Power BI.',
+            'Automação de planilhas em Excel.',
+            'Abertura de chamados.',
+          ],
+        },
+        {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
           company: 'Minsait (Indra Group), projeto Petrobras',
           period: 'mar. 2026 – dez. 2026',
@@ -448,7 +461,7 @@ export const CONTENT: Record<Language, Content> = {
       groups: [
         { title: 'Processes', items: ['Process mapping', 'BPMN', 'SIPOC', 'Flowcharts', 'Bottleneck analysis', 'Process redesign', 'Standardization', 'Process KPIs', 'Process automation', 'Kanban', 'Scrum', 'Lean'] },
         { title: 'Continuous improvement', items: ['Lean Six Sigma', 'PDCA', 'Pareto and Ishikawa', '5 Whys and 5W2H', 'ISO 9001'] },
-        { title: 'BI and spreadsheets', items: ['Power BI', 'DAX', 'Advanced Excel', 'Macros (VBA)', 'Power Automate'] },
+        { title: 'BI and spreadsheets', items: ['Power BI', 'DAX', 'Advanced Excel', 'Spreadsheet automation', 'Macros (VBA)', 'Power Automate', 'Power Apps'] },
         { title: 'Data', items: ['SQL', 'Python', 'pandas', 'DuckDB', 'Dimensional modeling'] },
         { title: 'Development', items: ['React', 'TypeScript', 'JavaScript', 'Git'] },
       ],
@@ -604,6 +617,19 @@ export const CONTENT: Record<Language, Content> = {
           period: 'Dec 2026 – Present',
           place: 'Campos dos Goytacazes, RJ',
           bullets: [],
+        },
+        {
+          role: 'HR Intern (People Analytics)',
+          company: 'Porto do Açu (internship)',
+          period: 'Jun 2026 – Dec 2026',
+          place: 'São João da Barra, RJ',
+          bullets: [
+            'Process automation with Power Automate.',
+            'Built an app with Power Apps.',
+            'Built and updated Power BI dashboards.',
+            'Excel spreadsheet automation.',
+            'Opening support tickets.',
+          ],
         },
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
