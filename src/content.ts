@@ -286,6 +286,13 @@ export const CONTENT: Record<Language, Content> = {
       lead: 'Onde apliquei processos, melhoria contínua e dados no trabalho.',
       items: [
         {
+          role: 'Analista de Planejamento I',
+          company: 'Infra S.A.',
+          period: 'dez. 2026 – atual',
+          place: 'Campos dos Goytacazes, RJ',
+          bullets: [],
+        },
+        {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
           company: 'Minsait (Indra Group), projeto Petrobras',
           period: 'mar. 2026 – dez. 2026',
@@ -591,6 +598,13 @@ export const CONTENT: Record<Language, Content> = {
       title: 'Experience',
       lead: 'Where I applied processes, continuous improvement and data at work.',
       items: [
+        {
+          role: 'Planning Analyst I',
+          company: 'Infra S.A.',
+          period: 'Dec 2026 – Present',
+          place: 'Campos dos Goytacazes, RJ',
+          bullets: [],
+        },
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
           company: 'Minsait (Indra Group), Petrobras project',

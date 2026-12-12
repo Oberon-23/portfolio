@@ -118,7 +118,7 @@ export const Experience = () => {
                   <small>{x.period}</small>
                 </div>
                 <p className="exp-meta">{x.company} · {x.place}</p>
-                <ul>{x.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
+                {x.bullets.length > 0 && <ul>{x.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
               </li>
             ))}
           </ol>
