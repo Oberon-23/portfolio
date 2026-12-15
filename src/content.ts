@@ -295,7 +295,7 @@ export const CONTENT: Record<Language, Content> = {
         {
           role: 'Estagiário de RH (People Analytics)',
           company: 'Porto do Açu (estágio)',
-          period: 'jun. 2026 – dez. 2026',
+          period: 'mar. 2026 – dez. 2026',
           place: 'São João da Barra, RJ',
           bullets: [
             'Automação de processos com Power Automate.',
@@ -621,7 +621,7 @@ export const CONTENT: Record<Language, Content> = {
         {
           role: 'HR Intern (People Analytics)',
           company: 'Porto do Açu (internship)',
-          period: 'Jun 2026 – Dec 2026',
+          period: 'Mar 2026 – Dec 2026',
           place: 'São João da Barra, RJ',
           bullets: [
             'Process automation with Power Automate.',
