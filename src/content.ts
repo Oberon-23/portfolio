@@ -293,7 +293,7 @@ export const CONTENT: Record<Language, Content> = {
           bullets: [],
         },
         {
-          role: 'Estagiário de RH (People Analytics)',
+          role: 'Estagiário de RH',
           company: 'Porto do Açu (estágio)',
           period: 'mar. 2026 – dez. 2026',
           place: 'São João da Barra, RJ',
@@ -619,7 +619,7 @@ export const CONTENT: Record<Language, Content> = {
           bullets: [],
         },
         {
-          role: 'HR Intern (People Analytics)',
+          role: 'HR Intern',
           company: 'Porto do Açu (internship)',
           period: 'Mar 2026 – Dec 2026',
           place: 'São João da Barra, RJ',
