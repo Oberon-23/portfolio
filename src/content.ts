@@ -293,19 +293,6 @@ export const CONTENT: Record<Language, Content> = {
           bullets: [],
         },
         {
-          role: 'Estagiário de RH',
-          company: 'Porto do Açu (estágio)',
-          period: 'mar. 2026 – dez. 2026',
-          place: 'São João da Barra, RJ',
-          bullets: [
-            'Automação de processos com Power Automate.',
-            'Criação de aplicativo com Power Apps.',
-            'Criação e atualização de dashboards em Power BI.',
-            'Automação de planilhas em Excel.',
-            'Abertura de chamados.',
-          ],
-        },
-        {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
           company: 'Minsait (Indra Group), projeto Petrobras',
           period: 'mar. 2026 – dez. 2026',
@@ -617,19 +604,6 @@ export const CONTENT: Record<Language, Content> = {
           period: 'Dec 2026 – Present',
           place: 'Campos dos Goytacazes, RJ',
           bullets: [],
-        },
-        {
-          role: 'HR Intern',
-          company: 'Porto do Açu (internship)',
-          period: 'Mar 2026 – Dec 2026',
-          place: 'São João da Barra, RJ',
-          bullets: [
-            'Process automation with Power Automate.',
-            'Built an app with Power Apps.',
-            'Built and updated Power BI dashboards.',
-            'Excel spreadsheet automation.',
-            'Opening support tickets.',
-          ],
         },
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
