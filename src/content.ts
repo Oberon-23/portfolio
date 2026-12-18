@@ -286,7 +286,7 @@ export const CONTENT: Record<Language, Content> = {
       lead: 'Onde apliquei processos, melhoria contínua e dados no trabalho.',
       items: [
         {
-          role: 'Analista de Planejamento I',
+          role: 'Analista de Planejamento Pleno',
           company: 'Infra S.A.',
           period: 'dez. 2026 – atual',
           place: 'Campos dos Goytacazes, RJ',
@@ -612,7 +612,7 @@ export const CONTENT: Record<Language, Content> = {
       lead: 'Where I applied processes, continuous improvement and data at work.',
       items: [
         {
-          role: 'Planning Analyst I',
+          role: 'Senior Planning Analyst',
           company: 'Infra S.A.',
           period: 'Dec 2026 – Present',
           place: 'Campos dos Goytacazes, RJ',
