@@ -135,7 +135,7 @@ export const CONTENT: Record<Language, Content> = {
       groups: [
         { title: 'Processos', items: ['Mapeamento de processos', 'BPMN', 'Bizagi', 'SIPOC', 'Fluxograma', 'Análise de gargalos', 'Redesenho de processos', 'Padronização', 'Indicadores de processo', 'Automação de processos', 'Planejamento de produção (PCP)', 'Kanban', 'Scrum', 'Lean'] },
         { title: 'Melhoria contínua', items: ['Lean Six Sigma', 'PDCA', 'Pareto e Ishikawa', '5 Porquês e 5W2H', 'VSM', 'Kaizen', '5S', 'Gestão de riscos', 'ISO 9001'] },
-        { title: 'BI e planilhas', items: ['Power BI', 'DAX', 'Relatórios gerenciais', 'Excel avançado', 'Automação de planilhas', 'Macros (VBA)', 'Power Automate', 'Power Apps'] },
+        { title: 'BI e planilhas', items: ['Power BI', 'DAX', 'Relatórios gerenciais', 'Excel avançado', 'Automação de planilhas', 'Macros (VBA)', 'Power Automate', 'Power Apps', 'SharePoint', 'DocuSign', 'Microsoft Planner'] },
         { title: 'Dados', items: ['SQL', 'Python', 'pandas', 'DuckDB', 'Modelagem dimensional'] },
         { title: 'Desenvolvimento', items: ['React', 'TypeScript', 'JavaScript', 'Git'] },
       ],
@@ -290,7 +290,14 @@ export const CONTENT: Record<Language, Content> = {
           company: 'Infra S.A.',
           period: 'dez. 2026 – atual',
           place: 'Campos dos Goytacazes, RJ',
-          bullets: [],
+          bullets: [
+            'Padronização e organização de bases de dados, para dar mais consistência, qualidade e confiabilidade às informações.',
+            'Gerenciamento e atualização de relatórios e controles gerenciais para acompanhar atividades e indicadores.',
+            'Automação de processos corporativos integrando DocuSign, Power Automate e SharePoint.',
+            'Criação e atualização de dashboards e ferramentas de acompanhamento no DocuSign e no Power BI.',
+            'Participação na implantação dos sistemas Linkana e Reconecta RH, apoiando a evolução dos processos.',
+            'Uso do Microsoft Planner para organizar e acompanhar as atividades semanais.',
+          ],
         },
         {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
@@ -448,7 +455,7 @@ export const CONTENT: Record<Language, Content> = {
       groups: [
         { title: 'Processes', items: ['Process mapping', 'BPMN', 'Bizagi', 'SIPOC', 'Flowcharts', 'Bottleneck analysis', 'Process redesign', 'Standardization', 'Process KPIs', 'Process automation', 'Production planning (PCP)', 'Kanban', 'Scrum', 'Lean'] },
         { title: 'Continuous improvement', items: ['Lean Six Sigma', 'PDCA', 'Pareto and Ishikawa', '5 Whys and 5W2H', 'VSM', 'Kaizen', '5S', 'Risk management', 'ISO 9001'] },
-        { title: 'BI and spreadsheets', items: ['Power BI', 'DAX', 'Management reporting', 'Advanced Excel', 'Spreadsheet automation', 'Macros (VBA)', 'Power Automate', 'Power Apps'] },
+        { title: 'BI and spreadsheets', items: ['Power BI', 'DAX', 'Management reporting', 'Advanced Excel', 'Spreadsheet automation', 'Macros (VBA)', 'Power Automate', 'Power Apps', 'SharePoint', 'DocuSign', 'Microsoft Planner'] },
         { title: 'Data', items: ['SQL', 'Python', 'pandas', 'DuckDB', 'Dimensional modeling'] },
         { title: 'Development', items: ['React', 'TypeScript', 'JavaScript', 'Git'] },
       ],
@@ -603,7 +610,14 @@ export const CONTENT: Record<Language, Content> = {
           company: 'Infra S.A.',
           period: 'Dec 2026 – Present',
           place: 'Campos dos Goytacazes, RJ',
-          bullets: [],
+          bullets: [
+            'Standardized and organized databases to improve the consistency, quality and reliability of information.',
+            'Managed and updated management reports and controls to track activities and indicators.',
+            'Automated corporate processes by integrating DocuSign, Power Automate and SharePoint.',
+            'Built and updated dashboards and tracking tools in DocuSign and Power BI.',
+            'Took part in rolling out the Linkana and Reconecta RH systems, supporting process improvement.',
+            'Used Microsoft Planner to organize and track weekly activities.',
+          ],
         },
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
