@@ -296,7 +296,7 @@ export const CONTENT: Record<Language, Content> = {
             'Automação de processos corporativos integrando DocuSign, Power Automate e SharePoint.',
             'Criação e atualização de dashboards e ferramentas de acompanhamento no DocuSign e no Power BI.',
             'Participação na implantação dos sistemas Linkana e Reconecta RH, apoiando a evolução dos processos.',
-            'Uso do Microsoft Planner para organizar e acompanhar as atividades semanais.',
+            'Uso do Microsoft Planner com Kanban para organizar e acompanhar as atividades semanais.',
           ],
         },
         {
@@ -616,7 +616,7 @@ export const CONTENT: Record<Language, Content> = {
             'Automated corporate processes by integrating DocuSign, Power Automate and SharePoint.',
             'Built and updated dashboards and tracking tools in DocuSign and Power BI.',
             'Took part in rolling out the Linkana and Reconecta RH systems, supporting process improvement.',
-            'Used Microsoft Planner to organize and track weekly activities.',
+            'Used Microsoft Planner with Kanban to organize and track weekly activities.',
           ],
         },
         {
