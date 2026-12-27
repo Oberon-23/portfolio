@@ -302,7 +302,7 @@ export const CONTENT: Record<Language, Content> = {
         },
         {
           role: 'Analista de Suporte Corporativo · Ponto Focal de Qualidade',
-          company: 'Indra Group (Minsait), projeto Petrobras',
+          company: 'Indra Group, projeto Petrobras',
           period: 'mar. 2026 – dez. 2026',
           place: 'Campos dos Goytacazes, RJ',
           bullets: [
@@ -314,7 +314,7 @@ export const CONTENT: Record<Language, Content> = {
         },
         {
           role: 'Analista Ticket Manager · Backoffice',
-          company: 'Indra Group (Minsait), projeto Petrobras',
+          company: 'Indra Group, projeto Petrobras',
           period: 'set. 2025 – mar. 2026',
           place: 'Campos dos Goytacazes, RJ',
           bullets: [
@@ -623,7 +623,7 @@ export const CONTENT: Record<Language, Content> = {
         },
         {
           role: 'Corporate Support Analyst · Quality Focal Point',
-          company: 'Indra Group (Minsait), Petrobras project',
+          company: 'Indra Group, Petrobras project',
           period: 'Mar 2026 – Dec 2026',
           place: 'Campos dos Goytacazes, Brazil',
           bullets: [
@@ -635,7 +635,7 @@ export const CONTENT: Record<Language, Content> = {
         },
         {
           role: 'Ticket Manager Analyst · Backoffice',
-          company: 'Indra Group (Minsait), Petrobras project',
+          company: 'Indra Group, Petrobras project',
           period: 'Sep 2025 – Mar 2026',
           place: 'Campos dos Goytacazes, Brazil',
           bullets: [
